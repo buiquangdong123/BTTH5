@@ -1,0 +1,8 @@
+n = input("Nhap so nguyen duong: ")
+
+tong = 0
+
+for digit in n:
+    tong += int(digit)
+
+print("Tong cac chu so =", tong)
